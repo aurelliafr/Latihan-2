@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example Semantic Web</title>
+</head>
+<body>
+    <header>
+        <img src="logo.png" alt="logo dummy">
+       <h1>Example Semantic Web with HTML5</h1>
+    </header>
+    <nav>
+        <a href="hal1.html">Link 1</a>
+        <a href="hal2.html">Link 2</a>
+        <a href="hal3.html">Link 3</a>
+        <a href="hal4.html">Link 4</a>
+    </nav>
+    <article>
+        <table border="1">
+    <caption>Kendaraan Sewaan</caption>
+    <tr>
+        <th>No</th>
+        <th>Nama Kendaraan</th>
+        <th>Jumlah</th>
+        <th>Status</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Nmax Merah</td>
+        <td>Motor</td>
+        <td>Tersedia</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Avanza Hitam</td>
+        <td>Mobil</td>
+        <td>Dipinjam</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Xenia Hitam</td>
+        <td>Mobil</td>
+        <td>Tersedia</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>PCX Putih</td>
+        <td>Motor</td>
+        <td>Dipinjam</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Avanza Hijau</td>
+        <td>Mobil</td>
+        <td>Dipinjam</td>
+    </tr>
+    </table>
+        <h2>Form Pemesanan Kendaraan</h2>
+        <form action="/submit" method="post">
+            <fieldset>
+                <legend>Formulir Pemesanan Kendaraan</legend>
+
+                <br>
+                <label for="nama">Nama Pemesan:</label>
+                <input type="text" id="nama" name="nama" required>
+                <br>
+
+                <br>
+                <label for="alamat">Alamat Pengiriman:</label>
+                <input type="text" id="alamat" name="alamat" required>
+                <br>
+
+                <br>
+                <label for="telepon">Nomor Telepon:</label>
+                <input type="number" id="telepon" name="telepon" pattern "[0-9]{12}" title="Masukkan 12 digit angka">
+                <br>
+
+                <br>
+                <label for="tanggal sewa">Tanggal Sewa:</label>
+                <input type="date" id="tanggal sewa" name="tanggal sewa" required>
+                <br>
+
+                <br>
+                <label for="tanggal kembali">Tanggal Pengembalian:</label>
+                <input type="date" id="tanggal kembali" name="tanggal kembali" required>
+                <br>
+
+                <br>
+                <label for="kendaraan">Jenis Kendaraan:</label>
+                <select id="kendaraan" name="kendaraan">
+                    <option value="mobil">Mobil</option>
+                    <option value="motor">Motor</option>
+                </select>
+                <br>
+
+                <br>
+                <label for="model">Model Kendaraan:</label>
+                <input type="text" id="model" name="model" required>
+                <br>
+
+                <br>
+                <label for="plat">Nomor Plat Kendaraan:</label>
+                <input type="text" id="plat" name="plat">
+                <br>
+
+                <br>
+                <label for="asuransi">Asuransi Tambahan:</label>
+                <input type="checkbox" id="asuransi" name="asuransi">
+                <br>
+
+                <br>
+                <label for="catatan">Catatan Khusus:</label>
+                <input type="text" id="catatan" name="catatan" required>
+                <br>
+
+                <br>
+                <button type="submit">Kirim</button>
+                <br>
+            </fieldset>
+        </form>
+    <footer>
+        Created by Aurel &copy; 2026
+    </footer>
+</body>
+</html>
